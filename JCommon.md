@@ -1,5 +1,17 @@
-Welcome to the JCommon Wiki.
+JCommon is a set of Java libraries that provide classes and functionnalities to help Java developpers.
 
-**Package list:**
+# Libraries
+The project is splitted within libraries (modules) dedicatec to specific Java doamin.
 
-[event](https://github.com/jorigin/jcommon/wiki/JCommon---Event)
+## JCommon Core
+
+## [JCommon Core](https://github.com/jorigin/jcommon/wiki/JCommon----JFX)
+JCommon JFX (jcommon-jfx) provide components and functionnalities dedicated to [Java](https://openjfx.io/). The integration of jcommon-jfx within a project can be done using the maven dependency:
+
+```
+<dependency>
+    <groupId>org.jorigin</groupId>
+    <artifactId>jcommon-jfx</artifactId>
+    <version>2.0.0-SNAPSHOT</version>
+</dependency>
+```
