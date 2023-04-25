@@ -7,7 +7,7 @@ The project is splitted within libraries (modules) dedicatec to specific Java do
 JCommon Core (jcommon-core) contains all the core functionnalities of the project.
 
 ## [JCommon JFX](https://github.com/jorigin/jcommon/wiki/JCommon----JFX)
-JCommon JFX (jcommon-jfx) provide components and functionnalities dedicated to [Java](https://openjfx.io/). The integration of jcommon-jfx within a project can be done using the maven dependency:
+JCommon JFX (jcommon-jfx) provide components and functionnalities dedicated to [JavaFX](https://openjfx.io/). The integration of jcommon-jfx within a project can be done using the maven dependency:
 
 ```
 <dependency>
