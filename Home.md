@@ -4,8 +4,9 @@ JCommon is a set of Java libraries that provide classes and functionnalities to 
 The project is splitted within libraries (modules) dedicatec to specific Java doamin.
 
 ## JCommon Core
+JCommon Core (jcommon-core) contains all the core functionnalities of the project.
 
-## [JCommon Core](https://github.com/jorigin/jcommon/wiki/JCommon----JFX)
+## [JCommon JFX](https://github.com/jorigin/jcommon/wiki/JCommon----JFX)
 JCommon JFX (jcommon-jfx) provide components and functionnalities dedicated to [Java](https://openjfx.io/). The integration of jcommon-jfx within a project can be done using the maven dependency:
 
 ```
@@ -15,3 +16,5 @@ JCommon JFX (jcommon-jfx) provide components and functionnalities dedicated to [
     <version>2.0.0-SNAPSHOT</version>
 </dependency>
 ```
+
+Examples and tutorials for JCommon JFX library are available within the [dedicated page](https://github.com/jorigin/jcommon/wiki/JCommon----JFX). 
