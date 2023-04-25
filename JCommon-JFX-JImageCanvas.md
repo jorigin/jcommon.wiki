@@ -71,3 +71,5 @@ This code is accessible from the jcommon-sample library ([JImageCanvasSample01.j
 Image image = new Image("file:mountain-lake-320x200.jpg");
 ```
 As JavaFX image loading only deals with URL, the ``file:`` is needed before the path of the image.
+
+![JCanvasImage](https://github.com/jorigin/jcommon/wiki/resources/jcanvasimage/jcanvasimagesample01A.png)
