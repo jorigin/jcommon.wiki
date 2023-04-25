@@ -61,7 +61,7 @@ Image image = new Image("file:mountain-lake-320x200.jpg");
 ```
 As JavaFX image loading only deals with URL, the ``file:`` is needed before the path of the image. If the application is running correctely, the following display is expected:
 
-![JCanvasImage](https://github.com/jorigin/jcommon
+![JCanvasImage](https://github.com/jorigin/jcommon)
 
 The JImageCanvas integrates many controls and functionnalities. The first ones are dedicated to the move of the view using default contols:
 * The image can be dragged within the canvas using the mouse dragging
